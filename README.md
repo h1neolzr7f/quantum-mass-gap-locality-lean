@@ -4,6 +4,7 @@
 [![Dual-Kernel Verified](https://img.shields.io/badge/Dual--Kernel-Lean%204%20%2B%20Rust%20nanoda__bin-brightgreen.svg)](#dual-kernel-verification)
 [![Zero Sorry](https://img.shields.io/badge/sorry-0-brightgreen.svg)](#dual-kernel-verification)
 [![Unconditional](https://img.shields.io/badge/Unconditional-5%2F5%20Theorems-brightgreen.svg)](#five-100-unconditional-pure-mathlib-headline-theorems)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24827264.svg)](https://doi.org/10.5281/zenodo.24827264)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Formally verified Lean 4.34.1 + Mathlib proofs of **five 100% unconditional, pure-Mathlib headline theorems** establishing the foundational locality, mass-gap exponential clustering, and half-integer spin gaplessness laws of quantum many-body physics — independently verified by both the Lean 4.34.1 default kernel and the independent Rust [`nanoda_bin`](https://github.com/ammkrn/nanoda_lib) kernel via `comparator` + `lean4export` (**zero external hypotheses**, **zero `sorry`**, **zero `native_decide`**, standard axioms `propext` / `Classical.choice` / `Quot.sound` only).
