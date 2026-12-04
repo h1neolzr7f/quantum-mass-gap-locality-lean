@@ -1,4 +1,4 @@
-name = "quantum-mass-gap-locality"
+name = "MassGapLocality"
 version = "1.0.0"
 defaultTargets = ["MassGapLocality", "Solution"]
 

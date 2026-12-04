@@ -1,5 +1,6 @@
 # Unconditional Dual-Kernel Verified Quantum Many-Body Locality, Mass-Gap Exponential Clustering, and the Haldane–Lieb–Schultz–Mattis Dichotomy
 
+[![Lean 4.34.1 & Python CI](https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean/actions/workflows/lean_ci.yml)
 [![Lean 4.34.1](https://img.shields.io/badge/Lean-4.34.1-blue.svg)](https://github.com/leanprover/lean4/releases/tag/v4.34.1)
 [![Dual-Kernel Verified](https://img.shields.io/badge/Dual--Kernel-Lean%204%20%2B%20Rust%20nanoda__bin-brightgreen.svg)](#dual-kernel-verification)
 [![Zero Sorry](https://img.shields.io/badge/sorry-0-brightgreen.svg)](#dual-kernel-verification)
@@ -69,3 +70,13 @@ python3 scripts/probe_quantum_mass_gap.py
 ```
 
 All five headline theorems in `Challenge.lean` / `Solution.lean` are verified in a single pass by `comparator` + `lean4export` against both the Lean 4.34.1 default kernel and the independent Rust `nanoda_bin` kernel, depending strictly on `{propext, Classical.choice, Quot.sound}`.
+
+## For Reviewers & Automated Agents (Machine-Readable Verification)
+
+- **Independent CI Build & Axiom Audit**: [GitHub Actions (`lean_ci.yml`)](https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean/actions/workflows/lean_ci.yml) rebuilds `MassGapLocality` and `Solution` on clean `ubuntu-latest` against pinned [`lake-manifest.json`](lake-manifest.json) (`mathlib v4.34.1`, rev `d13f23b723b8a846827a245b89c10fc7d3f11612`), audits zero `sorry`/`native_decide`, checks `#print axioms` (`propext`, `Classical.choice`, `Quot.sound` only), and runs [`scripts/probe_quantum_mass_gap.py`](scripts/probe_quantum_mass_gap.py).
+- **Zero-TCB Formal Statements**: [`Challenge.lean`](Challenge.lean) (5 pure-Mathlib theorems) vs. [`Solution.lean`](Solution.lean); dual-kernel audit (`Lean 4.34.1` + Rust `nanoda_bin`) recorded in [`reports/AUDIT.md`](reports/AUDIT.md).
+- **Direct Preprint & DOI Verification (Agent-Friendly, No Browser PoW Gate)**:
+  - Zenodo public JSON API: `https://zenodo.org/api/records/24827264` (Concept DOI `10.5281/zenodo.24827263`)
+  - Zenodo record page: `https://zenodo.org/records/24827264`
+  - GitHub Release & PDF mirror: `https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean/releases/tag/v1.0.0`
+  - Full Club Catalog (`llms.txt`): `https://h1neolzr7f.github.io/litang-academic-club/llms.txt`
